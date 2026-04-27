@@ -1,0 +1,11 @@
+{
+    "Image":"bell",
+    "Name":"Signal",
+    "Description":"To send a signal message everywhere",
+    "Content":"To send a signal message everywhere...",
+    "Access": 900000000,
+    "Reference": "aseqbase/signal",
+    "PreInstalls": [],
+    "PostInstalls": [],
+    "MetaData":[]
+}
