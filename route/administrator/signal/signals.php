@@ -7,7 +7,7 @@ $routeHandler = function ($data) {
     module("Table");
     $module = new Table("Signal");
     $module->KeyColumns = ["Name"];
-    $module->IncludeColumns = ["Path", "Method", "Name", "Table", "Command", "Pattern", 'Status', 'Access', 'UpdateTime'];
+    $module->IncludeColumns = ["Name", 'Numbers', "Path", "Method", "Table", "Command", "Pattern", 'Status', 'Access', 'UpdateTime'];
     $module->AllowServerSide = true;
     $module->Updatable = true;
     $module->UpdateAccess = \_::$User->SuperAccess;
