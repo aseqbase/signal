@@ -1,5 +1,5 @@
 {
-    "name":"Signal",
+    "name":"aseqbase/signal",
     "description":"To send a signal message everywhere",
     "type": "package",
     "license": "GPL-3.0-only",
